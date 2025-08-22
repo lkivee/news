@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>News Register</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.snow.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="logout.css">
+</head>
+<body>
+
+  <div class="container">
+    
+    <button id="logoutBtn" class="logout-btn">Logout</button>
+<div class="toast" id="toast"></div>
+
+    <h2>News Register Form</h2>
+    <form id="newsForm">
+      <input type="hidden" id="news_id" />
+
+      <label>Title:</label><br>
+      <input type="text" id="title" required><br><br>
+
+      <label>Description:</label><br>
+      <div id="descriptionEditor" style="height: 150px; background-color: white;"></div>
+      <input type="hidden" id="description" name="description"><br><br>
+
+      <label>Category:</label><br>
+      <select id="category" required>
+        <option value="">Select</option>
+        <option value="Politics">Politics</option>
+        <option value="Sports">Sports</option>
+        <option value="Technology">Technology</option>
+        <option value="Entertainment">Entertainment</option>
+        <option value="Style">Style</option>
+        <option value="Travel">Travel</option>
+        <option value="Health">Health</option>
+        <option value="Sports">Sports</option>
+      </select><br><br>
+
+      <label>Published By:</label><br>
+      <input type="text" id="published_by" required><br><br>
+
+      <label>Date:</label><br>
+      <input type="date" id="date" required><br><br>
+
+      <label>Image URL:</label><br>
+      <input type="text" id="img" required><br><br>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <br>
+    <button onclick="clearAllNews()">Clear All News</button>
+
+    <h3>News List</h3>
+    <table border="1">
+      <thead>
+        <tr>
+          <th></th>
+          <th>Title</th>
+          <th>Description</th>
+          <th>Category</th>
+          <th>Published By</th>
+          <th>Date</th>
+          <th>Trending</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="newsTable"></tbody>
+    </table>
+      </table>
+<div id="descriptionViewer" style="margin-top: 20px; padding: 10px; border: 1px solid #ccc; background-color: #f9f9f9; display: none;">
+  <div style="display: flex; justify-content: space-between; align-items: center;">
+    <h4>Description</h4>
+    <button onclick="document.getElementById('descriptionViewer').style.display='none'">Close</button>
+  </div>
+  <div id="fullDescription"></div>
+</div>
+
+<div id="toast" style="display:none; position:fixed; bottom:20px; left:50%; transform:translateX(-50%);
+  background:#365732; color:white; padding:10px 20px; border-radius:5px; font-family:sans-serif;">
+  Form submitted successfully!
+</div>
+
+<h3>News</h3>
+<div id="newsCards" class="card-container"></div>
+
+
+  <script>
+    const quill = new Quill('#descriptionEditor', {
+      theme: 'snow'
+    });
+  </script>
+  <script src="logout.js"></script>
+  <script src="script.js"></script>
+  <a class="link" href="card.html">View news List &rarr;</a>
+</body>
+</html>
+
+
+
+
+

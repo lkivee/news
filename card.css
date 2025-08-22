@@ -1,0 +1,248 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f9f9f9;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background: white;
+  padding: 15px 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 200;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #111;
+}
+
+.categories {
+  background: #fff;
+  padding: 8px 0;
+  position: sticky;
+  top: 58px;
+  z-index: 150;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+.categories.hidden {
+  transform: translateY(-100%);
+  opacity: 0;
+  pointer-events: none;
+}
+.categories ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+}
+.categories li {
+  cursor: pointer;
+  padding: 6px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+  color: #333;
+  transition: background-color 0.2s, color 0.2s;
+}
+.categories li:hover {
+  background: #e6e6e6;
+}
+.categories li.active {
+  background: #bb9f5a;
+  color: white;
+}
+
+h2 {
+  text-align: center;
+  margin: 15px 0;
+  font-weight: 700;
+  color: #222;
+}
+
+.content {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.news-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto 40px;
+  padding: 0 15px;
+  justify-content: center;
+}
+
+.trending {
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease;
+  max-width: 650px;
+  flex: 1 1 100%;
+}
+.trending:hover {
+  transform: scale(1.01);
+}
+.trending img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 6px 6px 0 0;
+}
+.trending h2 {
+  margin: 15px 15px 10px;
+  font-weight: 600;
+  color: #111;
+}
+.trending p {
+  margin: 0 15px 8px;
+  color: #555;
+}
+
+.news-list {
+  flex: 1 1 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.news-card-small {
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+  display: flex;
+  gap: 12px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  align-items: center;
+  padding: 10px;
+}
+.news-card-small:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+.news-card-small img {
+  width: 130px;
+  height: 85px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.news-card-small-content h4 {
+  margin: 0 0 5px 0;
+  font-size: 15px;
+  color: #111;
+  font-weight: 600;
+}
+.news-card-small-content p {
+  margin: 0;
+  font-size: 13px;
+  color: #666;
+}
+
+.detail-view {
+  max-width: 850px;
+  margin: 20px auto 40px;
+  background: white;
+  padding: 25px;
+  border-radius: 6px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333;
+}
+.detail-view img {
+  display: block;
+  margin: 0 auto 20px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+.detail-view h2 {
+  margin-top: 0;
+  font-weight: 700;
+  color: #222;
+}
+
+.back-button {
+  margin-bottom: 20px;
+}
+.back-button button {
+  padding: 10px 22px;
+  font-size: 15px;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  background-color: #bb9f5a;
+  color: white;
+}
+.back-button button:hover {
+  background-color: #a88e50;
+}
+
+.news-title {
+  font-weight: 700;
+}
+
+footer.site-footer {
+  text-align: center;
+  padding: 15px 10px;
+  font-size: 13px;
+  background: #f0f0f0;
+  color: #555;
+  border-top: 1px solid #ddd;
+  position: sticky;
+  bottom: 0;
+  z-index: 200;
+}
+
+
+
+.auth-buttons {
+  margin-left: auto; 
+  display: flex;
+  gap: 12px;
+}
+
+.auth-buttons .btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  font-size: 14px;
+}
+
+.auth-buttons .signup {
+  background-color: #bb9f5a;
+  color: #fff;
+}
+.auth-buttons .signup:hover {
+  background-color: #a88e50;
+}
+
+.auth-buttons .login {
+  background-color: transparent;
+  border: 1px solid #bb9f5a;
+  color: #bb9f5a;
+}
+.auth-buttons .login:hover {
+  background-color: #bb9f5a;
+  color: #fff;
+}

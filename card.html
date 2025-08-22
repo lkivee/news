@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>News</title>
+  <link rel="stylesheet" href="card.css">
+</head>
+<body>
+
+
+
+<header class="site-header">
+  <h1>Voyage ೯</h1>
+  <div class="auth-buttons">
+    <button class="btn signup" onclick="window.location.href='signup.html'">Sign Up</button>
+    <button class="btn login" onclick="window.location.href='login.html'">Login</button>
+  </div>
+</header>
+
+
+<nav class="categories" id="categoryNav">
+  <ul id="categoryMenu">
+    <li data-category="Home" class="active">Home</li>
+    <li data-category="Travel">Travel</li>
+    <li data-category="Technology">Technology</li>
+    <li data-category="Politics">Politics</li>
+    <li data-category="Health">Health</li>
+    <li data-category="Style">Style</li>
+    <li data-category="Sports">Sports</li>
+  </ul>
+</nav>
+
+<h2>News</h2>
+
+<div class="content">
+  <div id="newsCardContainer" class="news-container"></div>
+</div>
+
+<footer class="site-footer">
+  <p>&copy; Copyright 2025 Voyage ೯. All rights reserved. 
+  The Voyage ೯ is not responsible for the content of external sites. 
+  Read about our approach to external linking.</p>
+</footer>
+
+<script src="card.js"></script>
+  <a class="link" href="index.html">&larr; </a>
+</body>
+</html>
